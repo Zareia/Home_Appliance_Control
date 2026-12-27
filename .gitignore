@@ -1,0 +1,18 @@
+# Android
+.gradle/
+.idea/
+build/
+local.properties
+*.iml
+*.apk
+
+# IAR
+Debug/
+Release/
+settings/
+*.dep
+
+# Archives and installers
+*.rar
+*.zip
+*.exe
